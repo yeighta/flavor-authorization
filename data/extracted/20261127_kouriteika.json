@@ -1,0 +1,44 @@
+{
+  "date": "2026-11-27",
+  "kind": "shinki",
+  "filename": "20261127_kouriteika.pdf",
+  "url": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteika.pdf",
+  "products": [
+    {
+      "category": "葉巻たばこ",
+      "manufacturer": "Carmen Segundo",
+      "name": "Petit Corona",
+      "variant": "130mm 1本",
+      "grams": "",
+      "priceYen": 1300,
+      "country": "ﾆｶﾗｸﾞｱ"
+    },
+    {
+      "category": "葉巻たばこ",
+      "manufacturer": "Carmen Segundo",
+      "name": "Robusto",
+      "variant": "124mm 1本",
+      "grams": "",
+      "priceYen": 1700,
+      "country": "ﾆｶﾗｸﾞｱ"
+    },
+    {
+      "category": "葉巻たばこ",
+      "manufacturer": "",
+      "name": "Tatuaje Black Private Reserve Torpedo",
+      "variant": "155mm 1本",
+      "grams": "",
+      "priceYen": 3200,
+      "country": "ﾆｶﾗｸﾞｱ"
+    },
+    {
+      "category": "パイプたばこ",
+      "manufacturer": "GOLDEN LAYALINA",
+      "name": "Molasses Spring Water",
+      "variant": "缶",
+      "grams": "50.0g",
+      "priceYen": 1700,
+      "country": "ｱﾗﾌﾞ首長国連邦"
+    }
+  ]
+}

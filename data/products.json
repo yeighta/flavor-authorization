@@ -11455,6 +11455,26 @@
     "manufacturer": "Azure hookah tobacco",
     "name": "Alaskan Ice",
     "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Alaskan Ice",
+    "variant": "パウチ",
     "grams": "250.0g",
     "priceYen": 8750,
     "country": "アメリカ合衆国",
@@ -11474,6 +11494,26 @@
     "category": "パイプたばこ",
     "manufacturer": "Azure hookah tobacco",
     "name": "Apple Cider",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Apple Cider",
     "grams": "250.0g",
     "priceYen": 8750,
     "country": "アメリカ合衆国",
@@ -11486,6 +11526,86 @@
         "priceYen": 8750,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20220908_kouriteika.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Barista's Choice",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Bermuda Mint",
+    "variant": "パウチ",
+    "grams": "250.0g",
+    "priceYen": 9000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 9000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Berrymania",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Black Berry",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -12769,20 +12889,46 @@
   {
     "category": "パイプたばこ",
     "manufacturer": "Azure hookah tobacco",
+    "name": "Black Tea",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
     "name": "Blueberry",
     "variant": "パウチ",
     "grams": "100.0g",
-    "priceYen": 3500,
+    "priceYen": 4000,
     "country": "アメリカ合衆国",
-    "updatedDate": "2021-09-15",
+    "updatedDate": "2026-11-27",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou1.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2021-09-15",
         "priceYen": 3500,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou1.pdf"
+      },
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -12803,6 +12949,46 @@
         "priceYen": 8750,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20220721_kouriteika.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Cactus Blast",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Cactus Blast",
+    "variant": "パウチ",
+    "grams": "250.0g",
+    "priceYen": 9000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 9000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -12832,17 +13018,83 @@
     "name": "California Blue",
     "variant": "パウチ",
     "grams": "100.0g",
-    "priceYen": 3500,
+    "priceYen": 4000,
     "country": "アメリカ合衆国",
-    "updatedDate": "2021-09-15",
+    "updatedDate": "2026-11-27",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou1.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2021-09-15",
         "priceYen": 3500,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou1.pdf"
+      },
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Cherry Coke",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Chocolate Mint",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Cinnamon Cookies",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -12870,18 +13122,145 @@
     "category": "パイプたばこ",
     "manufacturer": "Azure hookah tobacco",
     "name": "Cocomania",
+    "variant": "パウチ",
     "grams": "100.0g",
-    "priceYen": 3400,
+    "priceYen": 4000,
     "country": "アメリカ合衆国",
-    "updatedDate": "2020-12-09",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20201209_kouriteika.pdf",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-12-09",
         "priceYen": 3400,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20201209_kouriteika.pdf"
+      },
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Cola",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Copacabana",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Cosmos",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Cucumelon",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "D Cherry",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Down Under",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -15347,6 +15726,26 @@
   {
     "category": "パイプたばこ",
     "manufacturer": "Azure hookah tobacco",
+    "name": "Grapefruit",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
     "name": "Grapemania",
     "variant": "パウチ",
     "grams": "250.0g",
@@ -15367,19 +15766,106 @@
   {
     "category": "パイプたばこ",
     "manufacturer": "Azure hookah tobacco",
-    "name": "Green Tea",
+    "name": "Green Apple",
+    "variant": "パウチ",
     "grams": "100.0g",
-    "priceYen": 3400,
+    "priceYen": 4000,
     "country": "アメリカ合衆国",
-    "updatedDate": "2020-12-09",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20201209_kouriteika.pdf",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Green Tea",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-12-09",
         "priceYen": 3400,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20201209_kouriteika.pdf"
+      },
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Grow a Pear",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Guavi",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Hokkaido Melon",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -15466,6 +15952,146 @@
   {
     "category": "パイプたばこ",
     "manufacturer": "Azure hookah tobacco",
+    "name": "Ice Lime",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Ice Pear",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Island City Blend",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Jasmine",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Jungle Juice",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Kokutou",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Lemongrass",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
     "name": "Lemon Sage Gold Line",
     "variant": "パウチ",
     "grams": "100.0g",
@@ -15486,6 +16112,66 @@
   {
     "category": "パイプたばこ",
     "manufacturer": "Azure hookah tobacco",
+    "name": "Life's Peach",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Lime Cola",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Lime",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
     "name": "Lime",
     "variant": "パウチ",
     "grams": "250.0g",
@@ -15500,6 +16186,86 @@
         "priceYen": 8750,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20220721_kouriteika.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Limoncello",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Lychee",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Mango Cheesecake",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Mangosteen",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -15529,17 +16295,23 @@
     "name": "MexiCola",
     "variant": "パウチ",
     "grams": "100.0g",
-    "priceYen": 3500,
+    "priceYen": 4000,
     "country": "アメリカ合衆国",
-    "updatedDate": "2021-09-15",
+    "updatedDate": "2026-11-27",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou1.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2021-09-15",
         "priceYen": 3500,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou1.pdf"
+      },
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -15587,18 +16359,25 @@
     "category": "パイプたばこ",
     "manufacturer": "Azure hookah tobacco",
     "name": "MXN Cola",
+    "variant": "パウチ",
     "grams": "100.0g",
-    "priceYen": 3400,
+    "priceYen": 4000,
     "country": "アメリカ合衆国",
-    "updatedDate": "2020-12-09",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20201209_kouriteika.pdf",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-12-09",
         "priceYen": 3400,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20201209_kouriteika.pdf"
+      },
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -15624,6 +16403,46 @@
   {
     "category": "パイプたばこ",
     "manufacturer": "Azure hookah tobacco",
+    "name": "New Grape Mint",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Orange Crush",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
     "name": "Orange My Guava",
     "grams": "250.0g",
     "priceYen": 8750,
@@ -15643,20 +16462,46 @@
   {
     "category": "パイプたばこ",
     "manufacturer": "Azure hookah tobacco",
+    "name": "Papaya",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
     "name": "Passion Fruit",
     "variant": "パウチ",
     "grams": "100.0g",
-    "priceYen": 3500,
+    "priceYen": 4000,
     "country": "アメリカ合衆国",
-    "updatedDate": "2023-10-16",
-    "source": "shinki",
-    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20231016_kouriteika.pdf",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2023-10-16",
         "priceYen": 3500,
         "source": "shinki",
         "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20231016_kouriteika.pdf"
+      },
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -15676,6 +16521,166 @@
         "priceYen": 8750,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20220908_kouriteika.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Persian Rose",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Pineapple Express",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Pineapple",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Pinky",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Pomegranate",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Queen of Fruits",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Raspberry Vanilla",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Rio Mint",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -15739,6 +16744,146 @@
   {
     "category": "パイプたばこ",
     "manufacturer": "Azure hookah tobacco",
+    "name": "Royal Citrus",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Royal Mango",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Royal Orange",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Royal Raspberry",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Solana Beach",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Sour",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Strawberry Guava",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
     "name": "Strawberry Passion",
     "grams": "250.0g",
     "priceYen": 8750,
@@ -15752,6 +16897,26 @@
         "priceYen": 8750,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20220908_kouriteika.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Strong Lychee",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -15830,6 +16995,66 @@
         "priceYen": 8750,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20220721_kouriteika.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Vanilla Bean",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Watermelon",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Azure hookah tobacco",
+    "name": "Whisky",
+    "variant": "パウチ",
+    "grams": "100.0g",
+    "priceYen": 4000,
+    "country": "アメリカ合衆国",
+    "updatedDate": "2026-11-27",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 4000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -50000,6 +51225,26 @@
         "priceYen": 8000,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210721_kouriteika.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Layalina Ya Layl",
+    "name": "Molasses Spring Water",
+    "variant": "缶",
+    "grams": "50.0g",
+    "priceYen": 1700,
+    "country": "アラブ首長国連邦",
+    "updatedDate": "2026-11-27",
+    "source": "shinki",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteika.pdf",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "priceYen": 1700,
+        "source": "shinki",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261127_kouriteika.pdf"
       }
     ]
   },
