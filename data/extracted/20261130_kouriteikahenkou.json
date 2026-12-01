@@ -1,0 +1,548 @@
+{
+  "date": "2026-11-30",
+  "kind": "henkou",
+  "filename": "20261130_kouriteikahenkou.pdf",
+  "url": "https://www.mof.go.jp/policy/tab_salt/topics/20261130_kouriteikahenkou.pdf",
+  "products": [
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾗｰｸ",
+      "name": "･ｾﾚｸﾄ･ﾒﾝｿｰﾙ･1･100ﾎﾞｯｸｽ",
+      "variant": "FSK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 530,
+      "country": "ｾﾙﾋﾞｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾗｰｸ",
+      "name": "･ｾﾚｸﾄ･ﾒﾝｿｰﾙ･5･100ﾎﾞｯｸｽ",
+      "variant": "FSK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 530,
+      "country": "ｾﾙﾋﾞｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾗｰｸ",
+      "name": "･ｾﾚｸﾄ･ﾊﾟｰﾌﾟﾙ･1･100ﾎﾞｯｸｽ",
+      "variant": "FSK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 530,
+      "country": "ｾﾙﾋﾞｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾗｰｸ",
+      "name": "100ﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 570,
+      "country": "ｾﾙﾋﾞｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾗｰｸ",
+      "name": "100ﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 570,
+      "country": "ｽｲｽ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾗｰｸ",
+      "name": "･ｸﾗｼｯｸ･ﾏｲﾙﾄﾞKSﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 570,
+      "country": "ｾﾙﾋﾞｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾗｰｸ",
+      "name": "･ｸﾗｼｯｸ･ﾏｲﾙﾄﾞKSﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 570,
+      "country": "ｲﾝﾄﾞﾈｼｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾗｰｸ",
+      "name": "･ｴｸｽﾄﾗ･3mg･100ﾎﾞｯｸｽ",
+      "variant": "FSK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 570,
+      "country": "ｾﾙﾋﾞｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾗｰｸ",
+      "name": "･ｴｸｽﾄﾗ･3mg･100ﾎﾞｯｸｽ",
+      "variant": "FSK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 570,
+      "country": "ﾘﾄｱﾆｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾗｰｸ",
+      "name": "･ｴｸｽﾄﾗ･3mg･KSﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 570,
+      "country": "ｾﾙﾋﾞｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾗｰｸ",
+      "name": "･ﾊｲﾌﾞﾘｯﾄﾞKSﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 570,
+      "country": "ﾘﾄｱﾆｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾗｰｸ",
+      "name": "･ﾊｲﾌﾞﾘｯﾄﾞKSﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 570,
+      "country": "ｲﾝﾄﾞﾈｼｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾗｰｸ",
+      "name": "KSﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 570,
+      "country": "ｾﾙﾋﾞｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾗｰｸ",
+      "name": "KSﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 570,
+      "country": "ｲﾝﾄﾞﾈｼｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾗｰｸ",
+      "name": "･ﾏｲﾙﾄﾞ･100ﾎﾞｯｸｽ",
+      "variant": "FSK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 570,
+      "country": "ｾﾙﾋﾞｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾗｰｸ",
+      "name": "･ﾏｲﾙﾄﾞ･100ﾎﾞｯｸｽ",
+      "variant": "FSK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 570,
+      "country": "ｽｲｽ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾗｰｸ",
+      "name": "･ﾏｲﾙﾄﾞ･100ﾎﾞｯｸｽ",
+      "variant": "FSK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 570,
+      "country": "ﾘﾄｱﾆｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾗｰｸ",
+      "name": "･ﾏｲﾙﾄﾞ･KSﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 570,
+      "country": "ｾﾙﾋﾞｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾗｰｸ",
+      "name": "･ﾏｲﾙﾄﾞ･KSﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 570,
+      "country": "ｽｲｽ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾗｰｸ",
+      "name": "･ﾏｲﾙﾄﾞ･KSﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 570,
+      "country": "ｲﾝﾄﾞﾈｼｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾗｰｸ",
+      "name": "･ｽｰﾊﾟｰ･5mg･100ﾎﾞｯｸｽ",
+      "variant": "FSK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 570,
+      "country": "ｾﾙﾋﾞｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾗｰｸ",
+      "name": "･ｽｰﾊﾟｰ･5mg･KSﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 570,
+      "country": "ｾﾙﾋﾞｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾗｰｸ",
+      "name": "･ｽｰﾊﾟｰ･ﾏｲﾙﾄﾞ100ﾎﾞｯｸｽ",
+      "variant": "FSK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 570,
+      "country": "ｾﾙﾋﾞｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾗｰｸ",
+      "name": "･ｳﾙﾄﾗ･1mg･100ﾎﾞｯｸｽ",
+      "variant": "FSK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 570,
+      "country": "ｾﾙﾋﾞｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾗｰｸ",
+      "name": "･ｳﾙﾄﾗ･1mg･100ﾎﾞｯｸｽ",
+      "variant": "FSK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 570,
+      "country": "ｽｲｽ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾗｰｸ",
+      "name": "･ｳﾙﾄﾗ･1mg･100ﾎﾞｯｸｽ",
+      "variant": "FSK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 570,
+      "country": "ﾘﾄｱﾆｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾗｰｸ",
+      "name": "･ｳﾙﾄﾗ･1mg･KSﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 570,
+      "country": "ｾﾙﾋﾞｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾏｰﾙﾎﾞﾛ",
+      "name": "ﾎﾞｯｸｽ",
+      "variant": "FK 20本 ｿﾌﾄﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 650,
+      "country": "ｾﾙﾋﾞｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾏｰﾙﾎﾞﾛ",
+      "name": "･ﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 650,
+      "country": "ｾﾙﾋﾞｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾏｰﾙﾎﾞﾛ",
+      "name": "･ﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 650,
+      "country": "ｽｲｽ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾏｰﾙﾎﾞﾛ",
+      "name": "･ﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 650,
+      "country": "ｲﾝﾄﾞﾈｼｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾏｰﾙﾎﾞﾛ",
+      "name": "･ﾐﾃﾞｨｱﾑ･ﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 650,
+      "country": "ｾﾙﾋﾞｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾏｰﾙﾎﾞﾛ",
+      "name": "･ﾐﾃﾞｨｱﾑ･ﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 650,
+      "country": "ｲﾝﾄﾞﾈｼｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾏｰﾙﾎﾞﾛ",
+      "name": "･ｺﾞｰﾙﾄﾞ･ﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 650,
+      "country": "ﾁｪｺ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾏｰﾙﾎﾞﾛ",
+      "name": "･ｺﾞｰﾙﾄﾞ･ﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 650,
+      "country": "ｲﾝﾄﾞﾈｼｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾏｰﾙﾎﾞﾛ",
+      "name": "･ｺﾞｰﾙﾄﾞ･100's･ﾎﾞｯｸｽ",
+      "variant": "FSK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 650,
+      "country": "ｾﾙﾋﾞｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾏｰﾙﾎﾞﾛ",
+      "name": "･ｸﾘｱ･ﾊｲﾌﾞﾘｯﾄﾞ･ｽﾘｰ･ﾎﾞｯｸｽ",
+      "variant": "FSK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 650,
+      "country": "ｾﾙﾋﾞｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾏｰﾙﾎﾞﾛ",
+      "name": "･ﾒﾝｿｰﾙ･12･ﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 650,
+      "country": "ｾﾙﾋﾞｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾏｰﾙﾎﾞﾛ",
+      "name": "･ﾒﾝｿｰﾙ･12･ﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 650,
+      "country": "ｲﾝﾄﾞﾈｼｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾏｰﾙﾎﾞﾛ",
+      "name": "･ﾒﾝｿｰﾙ･8･ﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 650,
+      "country": "ｾﾙﾋﾞｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾏｰﾙﾎﾞﾛ",
+      "name": "･ﾒﾝｿｰﾙ･8･ﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 650,
+      "country": "ｽｲｽ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾏｰﾙﾎﾞﾛ",
+      "name": "･ﾒﾝｿｰﾙ･8･ﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 650,
+      "country": "ﾘﾄｱﾆｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾏｰﾙﾎﾞﾛ",
+      "name": "･ﾒﾝｿｰﾙ･8･ﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 650,
+      "country": "ｲﾝﾄﾞﾈｼｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾏｰﾙﾎﾞﾛ",
+      "name": "･ﾒﾝｿｰﾙ･8･100's･ﾎﾞｯｸｽ",
+      "variant": "FSK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 650,
+      "country": "ｾﾙﾋﾞｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾏｰﾙﾎﾞﾛ",
+      "name": "･ﾒﾝｿｰﾙ･8･100's･ﾎﾞｯｸｽ",
+      "variant": "FSK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 650,
+      "country": "ﾘﾄｱﾆｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾏｰﾙﾎﾞﾛ",
+      "name": "･ﾒﾝｿｰﾙ･4･ﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 650,
+      "country": "ｾﾙﾋﾞｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾏｰﾙﾎﾞﾛ",
+      "name": "･ﾒﾝｿｰﾙ･4･ﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 650,
+      "country": "ｲﾝﾄﾞﾈｼｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾏｰﾙﾎﾞﾛ",
+      "name": "･ﾌﾞﾗｯｸ･ﾒﾝｿｰﾙ･8･ﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 650,
+      "country": "ｾﾙﾋﾞｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾏｰﾙﾎﾞﾛ",
+      "name": "･ｱｲｽ･ﾌﾞﾗｽﾄ･ﾒｶﾞ･8･ﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 650,
+      "country": "ｾﾙﾋﾞｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾏｰﾙﾎﾞﾛ",
+      "name": "･ｱｲｽ･ﾌﾞﾗｽﾄ･ﾒｶﾞ･8･ﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 650,
+      "country": "ｽｲｽ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾏｰﾙﾎﾞﾛ",
+      "name": "･ｱｲｽ･ﾌﾞﾗｽﾄ･ﾒｶﾞ･8･ﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 650,
+      "country": "ｲﾝﾄﾞﾈｼｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾏｰﾙﾎﾞﾛ",
+      "name": "･ｱｲｽ･ﾌﾞﾗｽﾄ･ﾒｶﾞ･5･ﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 650,
+      "country": "ｾﾙﾋﾞｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾏｰﾙﾎﾞﾛ",
+      "name": "･ｱｲｽ･ﾌﾞﾗｽﾄ･ﾒｶﾞ･5･ﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 650,
+      "country": "ｽｲｽ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾏｰﾙﾎﾞﾛ",
+      "name": "･ｱｲｽ･ﾌﾞﾗｽﾄ･ﾒｶﾞ･5･ﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 650,
+      "country": "ｲﾝﾄﾞﾈｼｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾏｰﾙﾎﾞﾛ",
+      "name": "･ｱｲｽ･ﾌﾞﾗｽﾄ･ﾒｶﾞ･1･ﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 650,
+      "country": "ｾﾙﾋﾞｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾏｰﾙﾎﾞﾛ",
+      "name": "･ｱｲｽ･ﾌﾞﾗｽﾄ･ﾒｶﾞ･1･ﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 650,
+      "country": "ｽｲｽ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾏｰﾙﾎﾞﾛ",
+      "name": "･ｱｲｽ･ﾌﾞﾗｽﾄ･ﾒｶﾞ･1･ﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 650,
+      "country": "ｲﾝﾄﾞﾈｼｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾏｰﾙﾎﾞﾛ",
+      "name": "･ﾄﾛﾋﾟｶﾙ･ｽﾌﾟﾗｯｼｭ･8･ﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 650,
+      "country": "ｲﾝﾄﾞﾈｼｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾏｰﾙﾎﾞﾛ",
+      "name": "･ﾀﾞﾌﾞﾙ･ﾊﾞｰｽﾄ･5･ﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 650,
+      "country": "ﾘﾄｱﾆｱ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ﾏｰﾙﾎﾞﾛ",
+      "name": "･ﾀﾞﾌﾞﾙ･ﾊﾞｰｽﾄ･5･ﾎﾞｯｸｽ",
+      "variant": "FK 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 650,
+      "country": "ｲﾝﾄﾞﾈｼｱ"
+    }
+  ]
+}
