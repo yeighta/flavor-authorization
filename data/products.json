@@ -25641,6 +25641,26 @@
   {
     "category": "パイプたばこ",
     "manufacturer": "DARKSIDE",
+    "name": "Blueberry Blast 2.0",
+    "variant": "箱",
+    "grams": "30.0g",
+    "priceYen": 1500,
+    "country": "ロシア",
+    "updatedDate": "2026-12-07",
+    "source": "shinki",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261207_kouriteika.pdf",
+    "history": [
+      {
+        "date": "2026-12-07",
+        "priceYen": 1500,
+        "source": "shinki",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261207_kouriteika.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "DARKSIDE",
     "name": "Blueberry Blast",
     "grams": "100.0g",
     "priceYen": 4400,
@@ -26243,6 +26263,26 @@
         "priceYen": 1500,
         "source": "shinki",
         "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20240813_kouriteika.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "DARKSIDE",
+    "name": "#Elderberry Tea",
+    "variant": "箱",
+    "grams": "100.0g",
+    "priceYen": 4400,
+    "country": "ロシア",
+    "updatedDate": "2026-12-07",
+    "source": "shinki",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261207_kouriteika.pdf",
+    "history": [
+      {
+        "date": "2026-12-07",
+        "priceYen": 4400,
+        "source": "shinki",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261207_kouriteika.pdf"
       }
     ]
   },
@@ -26686,6 +26726,26 @@
   {
     "category": "パイプたばこ",
     "manufacturer": "DARKSIDE",
+    "name": "#Juniper Tea",
+    "variant": "箱",
+    "grams": "100.0g",
+    "priceYen": 4400,
+    "country": "ロシア",
+    "updatedDate": "2026-12-07",
+    "source": "shinki",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261207_kouriteika.pdf",
+    "history": [
+      {
+        "date": "2026-12-07",
+        "priceYen": 4400,
+        "source": "shinki",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261207_kouriteika.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "DARKSIDE",
     "name": "Kalee Grapefruit 2.0",
     "grams": "100.0g",
     "priceYen": 4400,
@@ -26821,6 +26881,26 @@
         "priceYen": 1500,
         "source": "shinki",
         "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20240813_kouriteika.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "DARKSIDE",
+    "name": "#Lilac Tea",
+    "variant": "箱",
+    "grams": "100.0g",
+    "priceYen": 4400,
+    "country": "ロシア",
+    "updatedDate": "2026-12-07",
+    "source": "shinki",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261207_kouriteika.pdf",
+    "history": [
+      {
+        "date": "2026-12-07",
+        "priceYen": 4400,
+        "source": "shinki",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261207_kouriteika.pdf"
       }
     ]
   },
@@ -27914,6 +27994,26 @@
         "priceYen": 1500,
         "source": "shinki",
         "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20240813_kouriteika.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "DARKSIDE",
+    "name": "#Wintergreen Tea",
+    "variant": "箱",
+    "grams": "100.0g",
+    "priceYen": 4400,
+    "country": "ロシア",
+    "updatedDate": "2026-12-07",
+    "source": "shinki",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261207_kouriteika.pdf",
+    "history": [
+      {
+        "date": "2026-12-07",
+        "priceYen": 4400,
+        "source": "shinki",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261207_kouriteika.pdf"
       }
     ]
   },
