@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-14",
+  "kind": "shinki",
+  "filename": "20261214_kouriteika.pdf",
+  "url": "https://www.mof.go.jp/policy/tab_salt/topics/20261214_kouriteika.pdf",
+  "products": [
+    {
+      "category": "その他",
+      "manufacturer": "ﾗｯｷｰ･ｽﾄﾗｲｸ",
+      "name": "ﾌﾚｯｼｭ･ﾒﾝｿｰﾙ･glo hyper用",
+      "variant": "ﾌｨﾙﾀｰ付 20本 ﾊｰﾄﾞﾊﾟｯｸ",
+      "grams": "",
+      "priceYen": 500,
+      "country": "大韓民国"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ｱｰｸ･ﾛｰﾔﾙ",
+      "name": "･ﾍﾞﾘｰﾛｾﾞﾌﾚｯｼｭﾃｨｰ",
+      "variant": "FK84mm 20本 ﾎﾞｯｸｽ",
+      "grams": "",
+      "priceYen": 550,
+      "country": "ｳﾙｸﾞｱｲ"
+    },
+    {
+      "category": "紙巻たばこ",
+      "manufacturer": "ｱｰｸ･ﾛｰﾔﾙ",
+      "name": "･ﾍﾞﾘｰﾐｯｸｽﾌﾚｯｼｭ",
+      "variant": "FK84mm 20本 ﾎﾞｯｸｽ",
+      "grams": "",
+      "priceYen": 550,
+      "country": "ｳﾙｸﾞｱｲ"
+    }
+  ]
+}
