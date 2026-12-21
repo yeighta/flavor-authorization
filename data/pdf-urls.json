@@ -3525,5 +3525,17 @@
     "kind": "shinki",
     "url": "https://www.mof.go.jp/policy/tab_salt/topics/20261214_kouriteika.pdf",
     "filename": "20261214_kouriteika.pdf"
+  },
+  {
+    "date": "2026-12-18",
+    "kind": "shinki",
+    "url": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteika.pdf",
+    "filename": "20261218_kouriteika.pdf"
+  },
+  {
+    "date": "2026-12-18",
+    "kind": "henkou",
+    "url": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "filename": "20261218_kouriteikahenkou.pdf"
   }
 ]

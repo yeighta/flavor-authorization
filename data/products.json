@@ -8815,17 +8815,23 @@
     "name": "After Nine",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1750,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
         "priceYen": 1750,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -8835,17 +8841,23 @@
     "name": "Apple Cinnamon",
     "variant": "箱",
     "grams": "50.0g",
-    "priceYen": 1800,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2021-09-15",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2021-09-15",
         "priceYen": 1800,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -8875,17 +8887,23 @@
     "name": "Apricot",
     "variant": "箱",
     "grams": "50.0g",
-    "priceYen": 1800,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2021-09-15",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2021-09-15",
         "priceYen": 1800,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -8895,17 +8913,23 @@
     "name": "Arctic Blueberry",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1750,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
         "priceYen": 1750,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -8915,17 +8939,23 @@
     "name": "Arctic Cherry",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1750,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
         "priceYen": 1750,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -8935,17 +8965,23 @@
     "name": "Arctic Melon",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1750,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
         "priceYen": 1750,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -8955,17 +8991,23 @@
     "name": "Arctic Peach",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1750,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
         "priceYen": 1750,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -8973,18 +9015,25 @@
     "category": "パイプたばこ",
     "manufacturer": "Al Waha",
     "name": "Big Boy",
+    "variant": "箱",
     "grams": "50.0g",
-    "priceYen": 1750,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2020-12-09",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20201209_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-12-09",
         "priceYen": 1750,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20201209_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -8994,17 +9043,23 @@
     "name": "Blueberry Banana",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1750,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
         "priceYen": 1750,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -9014,17 +9069,23 @@
     "name": "Blueberry Guava",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1750,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
         "priceYen": 1750,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -9034,17 +9095,23 @@
     "name": "Blueberry Mix",
     "variant": "箱",
     "grams": "50.0g",
-    "priceYen": 1800,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2021-09-15",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2021-09-15",
         "priceYen": 1800,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -9054,17 +9121,23 @@
     "name": "Blueberry Vanilla Icecream",
     "variant": "箱",
     "grams": "50.0g",
-    "priceYen": 1800,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2021-09-15",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2021-09-15",
         "priceYen": 1800,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -9074,17 +9147,23 @@
     "name": "Cactus Lemon",
     "variant": "箱",
     "grams": "50.0g",
-    "priceYen": 1800,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2021-09-15",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2021-09-15",
         "priceYen": 1800,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -9094,17 +9173,23 @@
     "name": "Cali Twist",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1750,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
         "priceYen": 1750,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -9114,17 +9199,29 @@
     "name": "Cardamom",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1350,
+    "priceYen": 1800,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
         "priceYen": 1350,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 1800,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -9154,17 +9251,43 @@
     "name": "Chai Latte",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1750,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
         "priceYen": 1750,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Al Waha",
+    "name": "Cherry",
+    "variant": "箱",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "ヨルダン",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -9174,17 +9297,23 @@
     "name": "Chocolate",
     "variant": "箱",
     "grams": "50.0g",
-    "priceYen": 1800,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2021-09-15",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2021-09-15",
         "priceYen": 1800,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -9194,17 +9323,23 @@
     "name": "Cinnamon Gum",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1750,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
         "priceYen": 1750,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -9214,17 +9349,23 @@
     "name": "Cinnamon",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1350,
+    "priceYen": 1800,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
         "priceYen": 1350,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 1800,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -9234,17 +9375,43 @@
     "name": "Coconut",
     "variant": "箱",
     "grams": "50.0g",
-    "priceYen": 1800,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2021-09-15",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2021-09-15",
         "priceYen": 1800,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Al Waha",
+    "name": "Coffee",
+    "variant": "箱",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "ヨルダン",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -9254,17 +9421,23 @@
     "name": "Cola",
     "variant": "箱",
     "grams": "50.0g",
-    "priceYen": 1800,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2021-09-15",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2021-09-15",
         "priceYen": 1800,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -9274,17 +9447,63 @@
     "name": "Double Apple",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1350,
+    "priceYen": 1800,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
         "priceYen": 1350,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 1800,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Al Waha",
+    "name": "Dulce de Leche",
+    "variant": "箱",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "ヨルダン",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Al Waha",
+    "name": "Earl Grey",
+    "variant": "箱",
+    "grams": "50.0g",
+    "priceYen": 1800,
+    "country": "ヨルダン",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 1800,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -9989,17 +10208,23 @@
     "name": "Grapefruit",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1350,
+    "priceYen": 1800,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
         "priceYen": 1350,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 1800,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -10009,17 +10234,23 @@
     "name": "Grape",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1750,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
         "priceYen": 1750,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -10029,17 +10260,23 @@
     "name": "Green Lemon",
     "variant": "箱",
     "grams": "50.0g",
-    "priceYen": 1800,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2021-09-15",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2021-09-15",
         "priceYen": 1800,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -10049,17 +10286,23 @@
     "name": "Guava",
     "variant": "箱",
     "grams": "50.0g",
-    "priceYen": 1800,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2021-09-15",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2021-09-15",
         "priceYen": 1800,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -10069,17 +10312,43 @@
     "name": "Gum Mint",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1750,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
         "priceYen": 1750,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Al Waha",
+    "name": "Hawaii Beach",
+    "variant": "箱",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "ヨルダン",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -10089,17 +10358,23 @@
     "name": "Honey",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1350,
+    "priceYen": 1800,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
         "priceYen": 1350,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 1800,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -10109,17 +10384,23 @@
     "name": "Hot N Cold",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1750,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
         "priceYen": 1750,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -10127,18 +10408,25 @@
     "category": "パイプたばこ",
     "manufacturer": "Al Waha",
     "name": "Ice 66",
+    "variant": "箱",
     "grams": "50.0g",
-    "priceYen": 1750,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2020-12-09",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20201209_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-12-09",
         "priceYen": 1750,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20201209_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -10148,17 +10436,23 @@
     "name": "Ice Cream",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1750,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
         "priceYen": 1750,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -10168,17 +10462,23 @@
     "name": "Ice Mint",
     "variant": "箱",
     "grams": "50.0g",
-    "priceYen": 1800,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2021-09-15",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2021-09-15",
         "priceYen": 1800,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -10188,17 +10488,23 @@
     "name": "Icy Mango Tango",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1750,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
         "priceYen": 1750,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -10208,17 +10514,23 @@
     "name": "Jasmine",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1350,
+    "priceYen": 1800,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
         "priceYen": 1350,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 1800,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -10622,17 +10934,23 @@
     "name": "Kiwi",
     "variant": "箱",
     "grams": "50.0g",
-    "priceYen": 1800,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2021-09-15",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2021-09-15",
         "priceYen": 1800,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -10640,18 +10958,25 @@
     "category": "パイプたばこ",
     "manufacturer": "Al Waha",
     "name": "Lemon Chill",
+    "variant": "箱",
     "grams": "50.0g",
-    "priceYen": 1750,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2020-12-09",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20201209_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-12-09",
         "priceYen": 1750,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20201209_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -10661,17 +10986,23 @@
     "name": "Lemon Mint",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1750,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
         "priceYen": 1750,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -10683,15 +11014,27 @@
     "grams": "50.0g",
     "priceYen": 1800,
     "country": "ヨルダン",
-    "updatedDate": "2021-09-15",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2021-09-15",
         "priceYen": 1800,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 1800,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -10721,17 +11064,23 @@
     "name": "Libella Swing",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1750,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
         "priceYen": 1750,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -10741,17 +11090,29 @@
     "name": "Licorice",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1350,
+    "priceYen": 1800,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
         "priceYen": 1350,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 1800,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -10761,17 +11122,23 @@
     "name": "Lychee Cream",
     "variant": "箱",
     "grams": "50.0g",
-    "priceYen": 1800,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2021-09-15",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2021-09-15",
         "priceYen": 1800,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -10781,17 +11148,23 @@
     "name": "Magic Touch",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1750,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
         "priceYen": 1750,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -10801,17 +11174,23 @@
     "name": "Mango Lemonade",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1750,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
         "priceYen": 1750,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -10838,20 +11217,46 @@
   {
     "category": "パイプたばこ",
     "manufacturer": "Al Waha",
+    "name": "Max Pipe",
+    "variant": "箱",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "ヨルダン",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Al Waha",
     "name": "Melon Berry",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1750,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
         "priceYen": 1750,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -10878,14 +11283,54 @@
   {
     "category": "パイプたばこ",
     "manufacturer": "Al Waha",
+    "name": "Menthol Fusion",
+    "variant": "箱",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "ヨルダン",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Al Waha",
+    "name": "Milk Tea",
+    "variant": "箱",
+    "grams": "50.0g",
+    "priceYen": 1800,
+    "country": "ヨルダン",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 1800,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Al Waha",
     "name": "Mint",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1750,
+    "priceYen": 1800,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
@@ -10898,6 +11343,18 @@
         "priceYen": 1750,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 1800,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -10907,17 +11364,23 @@
     "name": "Mix Berry",
     "variant": "箱",
     "grams": "50.0g",
-    "priceYen": 1800,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2021-09-15",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2021-09-15",
         "priceYen": 1800,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -10927,17 +11390,23 @@
     "name": "One Day",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1750,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
         "priceYen": 1750,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -10947,17 +11416,23 @@
     "name": "Orange Mint",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1750,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
         "priceYen": 1750,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -10987,11 +11462,11 @@
     "name": "Pan Rasna",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1750,
+    "priceYen": 1800,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
@@ -11004,6 +11479,18 @@
         "priceYen": 1750,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 1800,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -11013,17 +11500,23 @@
     "name": "Peach",
     "variant": "箱",
     "grams": "50.0g",
-    "priceYen": 1800,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2021-09-15",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2021-09-15",
         "priceYen": 1800,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -11033,17 +11526,23 @@
     "name": "Pear Chill",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1350,
+    "priceYen": 1800,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
         "priceYen": 1350,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 1800,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -11053,17 +11552,23 @@
     "name": "Pistachio Cream",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1350,
+    "priceYen": 1800,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
         "priceYen": 1350,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 1800,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -11075,9 +11580,9 @@
     "grams": "50g",
     "priceYen": 1800,
     "country": "ヨルダン",
-    "updatedDate": "2021-09-15",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
@@ -11090,6 +11595,18 @@
         "priceYen": 1800,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 1800,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -11101,9 +11618,9 @@
     "grams": "50g",
     "priceYen": 1800,
     "country": "ヨルダン",
-    "updatedDate": "2021-09-15",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
@@ -11116,6 +11633,38 @@
         "priceYen": 1800,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 1800,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Al Waha",
+    "name": "Red Apple",
+    "variant": "箱",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "ヨルダン",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -11127,9 +11676,9 @@
     "grams": "50g",
     "priceYen": 1800,
     "country": "ヨルダン",
-    "updatedDate": "2021-09-15",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
@@ -11142,6 +11691,18 @@
         "priceYen": 1800,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 1800,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -11151,17 +11712,23 @@
     "name": "Spa",
     "variant": "箱",
     "grams": "50.0g",
-    "priceYen": 1800,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2021-09-15",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2021-09-15",
         "priceYen": 1800,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -11171,17 +11738,23 @@
     "name": "Spiced Chai",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1350,
+    "priceYen": 1800,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
         "priceYen": 1350,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 1800,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -11191,17 +11764,23 @@
     "name": "Strawberry",
     "variant": "箱",
     "grams": "50.0g",
-    "priceYen": 1800,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2021-09-15",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2021-09-15",
         "priceYen": 1800,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -11211,17 +11790,23 @@
     "name": "Summer Air",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1750,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
         "priceYen": 1750,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -11231,17 +11816,43 @@
     "name": "Sweet Shock",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1750,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
         "priceYen": 1750,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Al Waha",
+    "name": "Tea",
+    "variant": "箱",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "ヨルダン",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -11251,17 +11862,23 @@
     "name": "Turkish Coffee",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1350,
+    "priceYen": 1800,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
         "priceYen": 1350,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 1800,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -11271,17 +11888,23 @@
     "name": "Two Apple",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1750,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
         "priceYen": 1750,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -11289,18 +11912,25 @@
     "category": "パイプたばこ",
     "manufacturer": "Al Waha",
     "name": "U2",
+    "variant": "箱",
     "grams": "50.0g",
-    "priceYen": 1750,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2020-12-09",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20201209_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-12-09",
         "priceYen": 1750,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20201209_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -11312,9 +11942,9 @@
     "grams": "50g",
     "priceYen": 1800,
     "country": "ヨルダン",
-    "updatedDate": "2021-09-15",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
@@ -11327,6 +11957,18 @@
         "priceYen": 1800,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20210915_kouriteikahenkou2.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 1800,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -11336,17 +11978,23 @@
     "name": "Watermelon",
     "variant": "箱",
     "grams": "50g",
-    "priceYen": 1750,
+    "priceYen": 2000,
     "country": "ヨルダン",
-    "updatedDate": "2020-09-09",
+    "updatedDate": "2026-12-18",
     "source": "henkou",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2020-09-09",
         "priceYen": 1750,
         "source": "henkou",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20200909_kouriteikahenkou.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -23469,6 +24117,326 @@
   },
   {
     "category": "パイプたばこ",
+    "manufacturer": "Cre-Scents Neo",
+    "name": "Caramel Latte",
+    "variant": "缶",
+    "grams": "100.0g",
+    "priceYen": 3800,
+    "country": "マレーシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 3800,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Cre-Scents Neo",
+    "name": "Cassis",
+    "variant": "缶",
+    "grams": "100.0g",
+    "priceYen": 3800,
+    "country": "マレーシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 3800,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Cre-Scents Neo",
+    "name": "Citrus Lime",
+    "variant": "缶",
+    "grams": "100.0g",
+    "priceYen": 3800,
+    "country": "マレーシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 3800,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Cre-Scents Neo",
+    "name": "Cuban Cocktail",
+    "variant": "缶",
+    "grams": "100.0g",
+    "priceYen": 3800,
+    "country": "マレーシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 3800,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Cre-Scents Neo",
+    "name": "Energy Drink",
+    "variant": "缶",
+    "grams": "100.0g",
+    "priceYen": 3800,
+    "country": "マレーシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 3800,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Cre-Scents Neo",
+    "name": "Golden Cadillac",
+    "variant": "缶",
+    "grams": "100.0g",
+    "priceYen": 3800,
+    "country": "マレーシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 3800,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Cre-Scents Neo",
+    "name": "Grape",
+    "variant": "缶",
+    "grams": "100.0g",
+    "priceYen": 3800,
+    "country": "マレーシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 3800,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Cre-Scents Neo",
+    "name": "Guava",
+    "variant": "缶",
+    "grams": "100.0g",
+    "priceYen": 3800,
+    "country": "マレーシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 3800,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Cre-Scents Neo",
+    "name": "Lychee",
+    "variant": "缶",
+    "grams": "100.0g",
+    "priceYen": 3800,
+    "country": "マレーシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 3800,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Cre-Scents Neo",
+    "name": "Mango Lassi",
+    "variant": "缶",
+    "grams": "100.0g",
+    "priceYen": 3800,
+    "country": "マレーシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 3800,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Cre-Scents Neo",
+    "name": "Mangosteen",
+    "variant": "缶",
+    "grams": "100.0g",
+    "priceYen": 3800,
+    "country": "マレーシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 3800,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Cre-Scents Neo",
+    "name": "Mint",
+    "variant": "缶",
+    "grams": "100.0g",
+    "priceYen": 3800,
+    "country": "マレーシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 3800,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Cre-Scents Neo",
+    "name": "Musk Melon",
+    "variant": "缶",
+    "grams": "100.0g",
+    "priceYen": 3800,
+    "country": "マレーシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 3800,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Cre-Scents Neo",
+    "name": "Peach",
+    "variant": "缶",
+    "grams": "100.0g",
+    "priceYen": 3800,
+    "country": "マレーシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 3800,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Cre-Scents Neo",
+    "name": "Strawberry",
+    "variant": "缶",
+    "grams": "100.0g",
+    "priceYen": 3800,
+    "country": "マレーシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 3800,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Cre-Scents Neo",
+    "name": "White Sangria",
+    "variant": "缶",
+    "grams": "100.0g",
+    "priceYen": 3800,
+    "country": "マレーシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 3800,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
     "manufacturer": "Cre-Scents",
     "name": "Caramel Latte",
     "variant": "缶",
@@ -31886,20 +32854,246 @@
   {
     "category": "パイプたばこ",
     "manufacturer": "Doobacco",
+    "name": "After Eighteen",
+    "variant": "缶",
+    "grams": "250.0g",
+    "priceYen": 10000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "After Eighteen",
+    "variant": "缶",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "After Eighteen",
+    "variant": "缶",
+    "grams": "500.0g",
+    "priceYen": 20000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
     "name": "Apple Sambuca",
     "variant": "缶",
     "grams": "250.0g",
-    "priceYen": 7000,
+    "priceYen": 10000,
     "country": "インドネシア",
-    "updatedDate": "2018-06-28",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2018-06-28",
         "priceYen": 7000,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Apple Sambuca",
+    "variant": "缶",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Apple Sambuca",
+    "variant": "缶",
+    "grams": "500.0g",
+    "priceYen": 20000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Banana Split",
+    "variant": "缶",
+    "grams": "250.0g",
+    "priceYen": 10000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Banana Split",
+    "variant": "缶",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Banana Split",
+    "variant": "缶",
+    "grams": "500.0g",
+    "priceYen": 20000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Black Panther",
+    "variant": "缶",
+    "grams": "250.0g",
+    "priceYen": 10000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Black Panther",
+    "variant": "缶",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Black Panther",
+    "variant": "缶",
+    "grams": "500.0g",
+    "priceYen": 20000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -31909,17 +33103,63 @@
     "name": "Blue Magic",
     "variant": "缶",
     "grams": "250.0g",
-    "priceYen": 7000,
+    "priceYen": 10000,
     "country": "インドネシア",
-    "updatedDate": "2018-06-28",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2018-06-28",
         "priceYen": 7000,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Blue Magic",
+    "variant": "缶",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Blue Magic",
+    "variant": "缶",
+    "grams": "500.0g",
+    "priceYen": 20000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -31929,17 +33169,63 @@
     "name": "Cappuccino",
     "variant": "缶",
     "grams": "250.0g",
-    "priceYen": 7000,
+    "priceYen": 10000,
     "country": "インドネシア",
-    "updatedDate": "2018-06-28",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2018-06-28",
         "priceYen": 7000,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Cappuccino",
+    "variant": "缶",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Cappuccino",
+    "variant": "缶",
+    "grams": "500.0g",
+    "priceYen": 20000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -31949,17 +33235,123 @@
     "name": "Coco Blue",
     "variant": "缶",
     "grams": "250.0g",
-    "priceYen": 7000,
+    "priceYen": 10000,
     "country": "インドネシア",
-    "updatedDate": "2018-06-28",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2018-06-28",
         "priceYen": 7000,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Coco Blue",
+    "variant": "缶",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Coco Blue",
+    "variant": "缶",
+    "grams": "500.0g",
+    "priceYen": 20000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Coconut Milk",
+    "variant": "缶",
+    "grams": "250.0g",
+    "priceYen": 10000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Coconut Milk",
+    "variant": "缶",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Coconut Milk",
+    "variant": "缶",
+    "grams": "500.0g",
+    "priceYen": 20000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -31980,6 +33372,66 @@
         "priceYen": 7000,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Frankfurter Apple",
+    "variant": "缶",
+    "grams": "250.0g",
+    "priceYen": 10000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Frankfurter Apple",
+    "variant": "缶",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Frankfurter Apple",
+    "variant": "缶",
+    "grams": "500.0g",
+    "priceYen": 20000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -32009,17 +33461,243 @@
     "name": "Fresh Winter",
     "variant": "缶",
     "grams": "250.0g",
-    "priceYen": 7000,
+    "priceYen": 10000,
     "country": "インドネシア",
-    "updatedDate": "2018-06-28",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2018-06-28",
         "priceYen": 7000,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Fresh Winter",
+    "variant": "缶",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Fresh Winter",
+    "variant": "缶",
+    "grams": "500.0g",
+    "priceYen": 20000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Frozen Apple",
+    "variant": "缶",
+    "grams": "250.0g",
+    "priceYen": 10000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Frozen Apple",
+    "variant": "缶",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Frozen Apple",
+    "variant": "缶",
+    "grams": "500.0g",
+    "priceYen": 20000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Fruits Fun",
+    "variant": "缶",
+    "grams": "250.0g",
+    "priceYen": 10000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Fruits Fun",
+    "variant": "缶",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Fruits Fun",
+    "variant": "缶",
+    "grams": "500.0g",
+    "priceYen": 20000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Ginger Tea",
+    "variant": "缶",
+    "grams": "250.0g",
+    "priceYen": 10000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Ginger Tea",
+    "variant": "缶",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Ginger Tea",
+    "variant": "缶",
+    "grams": "500.0g",
+    "priceYen": 20000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -32029,17 +33707,63 @@
     "name": "Golden Peach",
     "variant": "缶",
     "grams": "250.0g",
-    "priceYen": 7000,
+    "priceYen": 10000,
     "country": "インドネシア",
-    "updatedDate": "2018-06-28",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2018-06-28",
         "priceYen": 7000,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Golden Peach",
+    "variant": "缶",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Golden Peach",
+    "variant": "缶",
+    "grams": "500.0g",
+    "priceYen": 20000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -32049,17 +33773,63 @@
     "name": "Grape Paradise",
     "variant": "缶",
     "grams": "250.0g",
-    "priceYen": 7000,
+    "priceYen": 10000,
     "country": "インドネシア",
-    "updatedDate": "2018-06-28",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2018-06-28",
         "priceYen": 7000,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Grape Paradise",
+    "variant": "缶",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Grape Paradise",
+    "variant": "缶",
+    "grams": "500.0g",
+    "priceYen": 20000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -32069,17 +33839,63 @@
     "name": "Honey Moon Melon",
     "variant": "缶",
     "grams": "250.0g",
-    "priceYen": 7000,
+    "priceYen": 10000,
     "country": "インドネシア",
-    "updatedDate": "2018-06-28",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2018-06-28",
         "priceYen": 7000,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Honey Moon Melon",
+    "variant": "缶",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Honey Moon Melon",
+    "variant": "缶",
+    "grams": "500.0g",
+    "priceYen": 20000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -32109,17 +33925,63 @@
     "name": "Ice Bubble Gum",
     "variant": "缶",
     "grams": "250.0g",
-    "priceYen": 7000,
+    "priceYen": 10000,
     "country": "インドネシア",
-    "updatedDate": "2018-06-28",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2018-06-28",
         "priceYen": 7000,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Ice Bubble Gum",
+    "variant": "缶",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Ice Bubble Gum",
+    "variant": "缶",
+    "grams": "500.0g",
+    "priceYen": 20000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -32129,17 +33991,63 @@
     "name": "Ice Lemon",
     "variant": "缶",
     "grams": "250.0g",
-    "priceYen": 7000,
+    "priceYen": 10000,
     "country": "インドネシア",
-    "updatedDate": "2018-06-28",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2018-06-28",
         "priceYen": 7000,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Ice Lemon",
+    "variant": "缶",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Ice Lemon",
+    "variant": "缶",
+    "grams": "500.0g",
+    "priceYen": 20000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -32149,17 +34057,23 @@
     "name": "Java Queen",
     "variant": "缶",
     "grams": "250.0g",
-    "priceYen": 8000,
+    "priceYen": 10000,
     "country": "インドネシア",
-    "updatedDate": "2022-02-17",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20220217_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2022-02-17",
         "priceYen": 8000,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20220217_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -32169,17 +34083,23 @@
     "name": "Java Queen",
     "variant": "缶",
     "grams": "50.0g",
-    "priceYen": 1600,
+    "priceYen": 2000,
     "country": "インドネシア",
-    "updatedDate": "2022-02-17",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20220217_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2022-02-17",
         "priceYen": 1600,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20220217_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -32189,17 +34109,23 @@
     "name": "Java Queen",
     "variant": "缶",
     "grams": "500.0g",
-    "priceYen": 16000,
+    "priceYen": 20000,
     "country": "インドネシア",
-    "updatedDate": "2022-02-17",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20220217_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2022-02-17",
         "priceYen": 16000,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20220217_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -32209,17 +34135,23 @@
     "name": "Kiwi Chill",
     "variant": "缶",
     "grams": "250.0g",
-    "priceYen": 7000,
+    "priceYen": 10000,
     "country": "インドネシア",
-    "updatedDate": "2018-06-28",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2018-06-28",
         "priceYen": 7000,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -32229,17 +34161,43 @@
     "name": "Kiwi Chill",
     "variant": "缶",
     "grams": "50.0g",
-    "priceYen": 1400,
+    "priceYen": 2000,
     "country": "インドネシア",
-    "updatedDate": "2018-06-28",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2018-06-28",
         "priceYen": 1400,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Kiwi Chill",
+    "variant": "缶",
+    "grams": "500.0g",
+    "priceYen": 20000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -32249,17 +34207,63 @@
     "name": "Lemonade",
     "variant": "缶",
     "grams": "250.0g",
-    "priceYen": 7000,
+    "priceYen": 10000,
     "country": "インドネシア",
-    "updatedDate": "2018-06-28",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2018-06-28",
         "priceYen": 7000,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Lemonade",
+    "variant": "缶",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Lemonade",
+    "variant": "缶",
+    "grams": "500.0g",
+    "priceYen": 20000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -32269,17 +34273,23 @@
     "name": "Lemon Cake",
     "variant": "缶",
     "grams": "250.0g",
-    "priceYen": 8000,
+    "priceYen": 10000,
     "country": "インドネシア",
-    "updatedDate": "2022-02-17",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20220217_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2022-02-17",
         "priceYen": 8000,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20220217_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -32289,17 +34299,23 @@
     "name": "Lemon Cake",
     "variant": "缶",
     "grams": "50.0g",
-    "priceYen": 1600,
+    "priceYen": 2000,
     "country": "インドネシア",
-    "updatedDate": "2022-02-17",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20220217_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2022-02-17",
         "priceYen": 1600,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20220217_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -32309,17 +34325,83 @@
     "name": "Lemon Cake",
     "variant": "缶",
     "grams": "500.0g",
-    "priceYen": 16000,
+    "priceYen": 20000,
     "country": "インドネシア",
-    "updatedDate": "2022-02-17",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20220217_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2022-02-17",
         "priceYen": 16000,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20220217_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Lychee",
+    "variant": "缶",
+    "grams": "250.0g",
+    "priceYen": 10000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Lychee",
+    "variant": "缶",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Lychee",
+    "variant": "缶",
+    "grams": "500.0g",
+    "priceYen": 20000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -32329,17 +34411,23 @@
     "name": "Malioboro",
     "variant": "缶",
     "grams": "250.0g",
-    "priceYen": 8000,
+    "priceYen": 10000,
     "country": "インドネシア",
-    "updatedDate": "2022-02-17",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20220217_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2022-02-17",
         "priceYen": 8000,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20220217_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -32349,17 +34437,23 @@
     "name": "Malioboro",
     "variant": "缶",
     "grams": "50.0g",
-    "priceYen": 1600,
+    "priceYen": 2000,
     "country": "インドネシア",
-    "updatedDate": "2022-02-17",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20220217_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2022-02-17",
         "priceYen": 1600,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20220217_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -32369,17 +34463,23 @@
     "name": "Malioboro",
     "variant": "缶",
     "grams": "500.0g",
-    "priceYen": 16000,
+    "priceYen": 20000,
     "country": "インドネシア",
-    "updatedDate": "2022-02-17",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20220217_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2022-02-17",
         "priceYen": 16000,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20220217_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -32389,17 +34489,63 @@
     "name": "Maracuja Heaven",
     "variant": "缶",
     "grams": "250.0g",
-    "priceYen": 7000,
+    "priceYen": 10000,
     "country": "インドネシア",
-    "updatedDate": "2018-06-28",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2018-06-28",
         "priceYen": 7000,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Maracuja Heaven",
+    "variant": "缶",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Maracuja Heaven",
+    "variant": "缶",
+    "grams": "500.0g",
+    "priceYen": 20000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -32409,17 +34555,63 @@
     "name": "Milk",
     "variant": "缶",
     "grams": "250.0g",
-    "priceYen": 7000,
+    "priceYen": 10000,
     "country": "インドネシア",
-    "updatedDate": "2018-06-28",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2018-06-28",
         "priceYen": 7000,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Milk",
+    "variant": "缶",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Milk",
+    "variant": "缶",
+    "grams": "500.0g",
+    "priceYen": 20000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -32446,6 +34638,66 @@
   {
     "category": "パイプたばこ",
     "manufacturer": "Doobacco",
+    "name": "Mojito Cocktail",
+    "variant": "缶",
+    "grams": "250.0g",
+    "priceYen": 10000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Mojito Cocktail",
+    "variant": "缶",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Mojito Cocktail",
+    "variant": "缶",
+    "grams": "500.0g",
+    "priceYen": 20000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
     "name": "Orange Mandarin",
     "variant": "缶",
     "grams": "250.0g",
@@ -32466,20 +34718,186 @@
   {
     "category": "パイプたばこ",
     "manufacturer": "Doobacco",
+    "name": "Orange Sunkist",
+    "variant": "缶",
+    "grams": "250.0g",
+    "priceYen": 10000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Orange Sunkist",
+    "variant": "缶",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Orange Sunkist",
+    "variant": "缶",
+    "grams": "500.0g",
+    "priceYen": 20000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Original Cola",
+    "variant": "缶",
+    "grams": "250.0g",
+    "priceYen": 10000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Original Cola",
+    "variant": "缶",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Original Cola",
+    "variant": "缶",
+    "grams": "500.0g",
+    "priceYen": 20000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
     "name": "Pink Lady",
     "variant": "缶",
     "grams": "250.0g",
-    "priceYen": 7000,
+    "priceYen": 10000,
     "country": "インドネシア",
-    "updatedDate": "2018-06-28",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2018-06-28",
         "priceYen": 7000,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Pink Lady",
+    "variant": "缶",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Pink Lady",
+    "variant": "缶",
+    "grams": "500.0g",
+    "priceYen": 20000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -34901,17 +37319,123 @@
     "name": "Rock Melon",
     "variant": "缶",
     "grams": "250.0g",
-    "priceYen": 7000,
+    "priceYen": 10000,
     "country": "インドネシア",
-    "updatedDate": "2018-06-28",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2018-06-28",
         "priceYen": 7000,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Rock Melon",
+    "variant": "缶",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Rock Melon",
+    "variant": "缶",
+    "grams": "500.0g",
+    "priceYen": 20000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Royal Mint",
+    "variant": "缶",
+    "grams": "250.0g",
+    "priceYen": 10000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Royal Mint",
+    "variant": "缶",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Royal Mint",
+    "variant": "缶",
+    "grams": "500.0g",
+    "priceYen": 20000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -34921,17 +37445,63 @@
     "name": "Scotch Whiskey",
     "variant": "缶",
     "grams": "250.0g",
-    "priceYen": 7000,
+    "priceYen": 10000,
     "country": "インドネシア",
-    "updatedDate": "2018-06-28",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2018-06-28",
         "priceYen": 7000,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Scotch Whiskey",
+    "variant": "缶",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Scotch Whiskey",
+    "variant": "缶",
+    "grams": "500.0g",
+    "priceYen": 20000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -34941,17 +37511,63 @@
     "name": "Sex on the Beach",
     "variant": "缶",
     "grams": "250.0g",
-    "priceYen": 7000,
+    "priceYen": 10000,
     "country": "インドネシア",
-    "updatedDate": "2018-06-28",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2018-06-28",
         "priceYen": 7000,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Sex on the Beach",
+    "variant": "缶",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Sex on the Beach",
+    "variant": "缶",
+    "grams": "500.0g",
+    "priceYen": 20000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -34961,17 +37577,63 @@
     "name": "Strawberry Kiss",
     "variant": "缶",
     "grams": "250.0g",
-    "priceYen": 7000,
+    "priceYen": 10000,
     "country": "インドネシア",
-    "updatedDate": "2018-06-28",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2018-06-28",
         "priceYen": 7000,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Strawberry Kiss",
+    "variant": "缶",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Strawberry Kiss",
+    "variant": "缶",
+    "grams": "500.0g",
+    "priceYen": 20000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -34981,17 +37643,23 @@
     "name": "Sweet Yoghurt",
     "variant": "缶",
     "grams": "250.0g",
-    "priceYen": 7000,
+    "priceYen": 10000,
     "country": "インドネシア",
-    "updatedDate": "2018-06-28",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2018-06-28",
         "priceYen": 7000,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -35001,17 +37669,43 @@
     "name": "Sweet Yoghurt",
     "variant": "缶",
     "grams": "50.0g",
-    "priceYen": 1400,
+    "priceYen": 2000,
     "country": "インドネシア",
-    "updatedDate": "2018-06-28",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2018-06-28",
         "priceYen": 1400,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Sweet Yoghurt",
+    "variant": "缶",
+    "grams": "500.0g",
+    "priceYen": 20000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -35021,17 +37715,63 @@
     "name": "Tequila Sunrise",
     "variant": "缶",
     "grams": "250.0g",
-    "priceYen": 7000,
+    "priceYen": 10000,
     "country": "インドネシア",
-    "updatedDate": "2018-06-28",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2018-06-28",
         "priceYen": 7000,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Tequila Sunrise",
+    "variant": "缶",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Tequila Sunrise",
+    "variant": "缶",
+    "grams": "500.0g",
+    "priceYen": 20000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -35041,17 +37781,123 @@
     "name": "Tropical Mango",
     "variant": "缶",
     "grams": "250.0g",
-    "priceYen": 7000,
+    "priceYen": 10000,
     "country": "インドネシア",
-    "updatedDate": "2018-06-28",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2018-06-28",
         "priceYen": 7000,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20220101id_/https://www.mof.go.jp/policy/tab_salt/topics/20180628_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Tropical Mango",
+    "variant": "缶",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "Tropical Mango",
+    "variant": "缶",
+    "grams": "500.0g",
+    "priceYen": 20000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "True Love",
+    "variant": "缶",
+    "grams": "250.0g",
+    "priceYen": 10000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "True Love",
+    "variant": "缶",
+    "grams": "50.0g",
+    "priceYen": 2000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
+      }
+    ]
+  },
+  {
+    "category": "パイプたばこ",
+    "manufacturer": "Doobacco",
+    "name": "True Love",
+    "variant": "缶",
+    "grams": "500.0g",
+    "priceYen": 20000,
+    "country": "インドネシア",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -35061,17 +37907,23 @@
     "name": "White Grape",
     "variant": "缶",
     "grams": "250.0g",
-    "priceYen": 8000,
+    "priceYen": 10000,
     "country": "インドネシア",
-    "updatedDate": "2022-02-17",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20220217_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2022-02-17",
         "priceYen": 8000,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20220217_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 10000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -35081,17 +37933,23 @@
     "name": "White Grape",
     "variant": "缶",
     "grams": "50.0g",
-    "priceYen": 1600,
+    "priceYen": 2000,
     "country": "インドネシア",
-    "updatedDate": "2022-02-17",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20220217_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2022-02-17",
         "priceYen": 1600,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20220217_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 2000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
@@ -35101,17 +37959,23 @@
     "name": "White Grape",
     "variant": "缶",
     "grams": "500.0g",
-    "priceYen": 16000,
+    "priceYen": 20000,
     "country": "インドネシア",
-    "updatedDate": "2022-02-17",
-    "source": "shinki",
-    "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20220217_kouriteika.pdf",
+    "updatedDate": "2026-12-18",
+    "source": "henkou",
+    "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf",
     "history": [
       {
         "date": "2022-02-17",
         "priceYen": 16000,
         "source": "shinki",
         "sourceUrl": "https://web.archive.org/web/20230101id_/https://www.mof.go.jp/policy/tab_salt/topics/20220217_kouriteika.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "priceYen": 20000,
+        "source": "henkou",
+        "sourceUrl": "https://www.mof.go.jp/policy/tab_salt/topics/20261218_kouriteikahenkou.pdf"
       }
     ]
   },
