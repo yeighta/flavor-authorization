@@ -342,6 +342,20 @@
         "https://shishadex.com/database/"
       ]
     },
+    "Cre-Scents Neo": {
+      "manufacturer": "Cre-Scents Neo",
+      "type": "shisha",
+      "confidence": "high",
+      "reason": "複数の販売店・データベース・シーシャカフェのサイトで、Cre-Scents Neo が「水たばこ用タバコ」「シーシャフレーバー」と明記されており、製品ページでもシーシャ用として販売されている。",
+      "brandFound": true,
+      "sources": [
+        "https://www.shishiket.com/store/products/detail/76",
+        "https://shishadex.com/database/cre-scents/",
+        "https://shishabeta.com/cre-scents/",
+        "https://kemurinote.com/flavor/992e57c9-acb5-4f22-bbcd-f031d85ef3df",
+        "https://mokulog.app/flavors/1928"
+      ]
+    },
     "D\u0026R": {
       "manufacturer": "D\u0026R",
       "type": "kiseru",
