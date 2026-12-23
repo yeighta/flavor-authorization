@@ -1,0 +1,332 @@
+{
+  "date": "2026-12-22",
+  "kind": "shinki",
+  "filename": "20261222_kouriteika.pdf",
+  "url": "https://www.mof.go.jp/policy/tab_salt/topics/20261222_kouriteika.pdf",
+  "products": [
+    {
+      "category": "パイプたばこ",
+      "manufacturer": "JENT",
+      "name": "Jasmine Oolong",
+      "variant": "瓶",
+      "grams": "100.0g",
+      "priceYen": 4500,
+      "country": "ﾛｼｱ\nﾓﾙﾄﾞﾊﾞ"
+    },
+    {
+      "category": "パイプたばこ",
+      "manufacturer": "JENT",
+      "name": "Mojito",
+      "variant": "瓶",
+      "grams": "100.0g",
+      "priceYen": 4500,
+      "country": "ﾛｼｱ\nﾓﾙﾄﾞﾊﾞ"
+    },
+    {
+      "category": "パイプたばこ",
+      "manufacturer": "JENT",
+      "name": "Thyme",
+      "variant": "瓶",
+      "grams": "100.0g",
+      "priceYen": 4500,
+      "country": "ﾛｼｱ\nﾓﾙﾄﾞﾊﾞ"
+    },
+    {
+      "category": "パイプたばこ",
+      "manufacturer": "JENT",
+      "name": "Aperol Spritz",
+      "variant": "瓶",
+      "grams": "100.0g",
+      "priceYen": 4500,
+      "country": "ﾛｼｱ\nﾓﾙﾄﾞﾊﾞ"
+    },
+    {
+      "category": "パイプたばこ",
+      "manufacturer": "JENT",
+      "name": "Needles",
+      "variant": "瓶",
+      "grams": "100.0g",
+      "priceYen": 4500,
+      "country": "ﾛｼｱ\nﾓﾙﾄﾞﾊﾞ"
+    },
+    {
+      "category": "パイプたばこ",
+      "manufacturer": "JENT",
+      "name": "Absinthe",
+      "variant": "瓶",
+      "grams": "100.0g",
+      "priceYen": 4500,
+      "country": "ﾛｼｱ\nﾓﾙﾄﾞﾊﾞ"
+    },
+    {
+      "category": "パイプたばこ",
+      "manufacturer": "JENT",
+      "name": "Christmas Wine",
+      "variant": "瓶",
+      "grams": "100.0g",
+      "priceYen": 4500,
+      "country": "ﾛｼｱ\nﾓﾙﾄﾞﾊﾞ"
+    },
+    {
+      "category": "パイプたばこ",
+      "manufacturer": "JENT",
+      "name": "Golden Raspberry",
+      "variant": "瓶",
+      "grams": "100.0g",
+      "priceYen": 4500,
+      "country": "ﾛｼｱ\nﾓﾙﾄﾞﾊﾞ"
+    },
+    {
+      "category": "パイプたばこ",
+      "manufacturer": "JENT",
+      "name": "Kahlua Milk",
+      "variant": "瓶",
+      "grams": "100.0g",
+      "priceYen": 4500,
+      "country": "ﾛｼｱ\nﾓﾙﾄﾞﾊﾞ"
+    },
+    {
+      "category": "パイプたばこ",
+      "manufacturer": "BAZA",
+      "name": "Mango",
+      "variant": "箱",
+      "grams": "250.0g",
+      "priceYen": 11000,
+      "country": "ﾛｼｱ"
+    },
+    {
+      "category": "パイプたばこ",
+      "manufacturer": "BAZA",
+      "name": "Milky Chocolate",
+      "variant": "箱",
+      "grams": "250.0g",
+      "priceYen": 11000,
+      "country": "ﾛｼｱ"
+    },
+    {
+      "category": "パイプたばこ",
+      "manufacturer": "BAZA",
+      "name": "Tarragon",
+      "variant": "箱",
+      "grams": "250.0g",
+      "priceYen": 11000,
+      "country": "ﾛｼｱ"
+    },
+    {
+      "category": "パイプたばこ",
+      "manufacturer": "BAZA",
+      "name": "Feijoa",
+      "variant": "箱",
+      "grams": "250.0g",
+      "priceYen": 11000,
+      "country": "ﾛｼｱ"
+    },
+    {
+      "category": "パイプたばこ",
+      "manufacturer": "BAZA",
+      "name": "White Tea",
+      "variant": "箱",
+      "grams": "250.0g",
+      "priceYen": 11000,
+      "country": "ﾛｼｱ"
+    },
+    {
+      "category": "パイプたばこ",
+      "manufacturer": "BAZA",
+      "name": "Milk",
+      "variant": "箱",
+      "grams": "250.0g",
+      "priceYen": 11000,
+      "country": "ﾛｼｱ"
+    },
+    {
+      "category": "パイプたばこ",
+      "manufacturer": "BAZA",
+      "name": "Butter",
+      "variant": "箱",
+      "grams": "250.0g",
+      "priceYen": 11000,
+      "country": "ﾛｼｱ"
+    },
+    {
+      "category": "パイプたばこ",
+      "manufacturer": "BAZA",
+      "name": "Popcorn",
+      "variant": "箱",
+      "grams": "250.0g",
+      "priceYen": 11000,
+      "country": "ﾛｼｱ"
+    },
+    {
+      "category": "パイプたばこ",
+      "manufacturer": "BAZA",
+      "name": "Dandelion",
+      "variant": "箱",
+      "grams": "250.0g",
+      "priceYen": 11000,
+      "country": "ﾛｼｱ"
+    },
+    {
+      "category": "パイプたばこ",
+      "manufacturer": "BAZA",
+      "name": "Musk",
+      "variant": "箱",
+      "grams": "250.0g",
+      "priceYen": 11000,
+      "country": "ﾛｼｱ"
+    },
+    {
+      "category": "パイプたばこ",
+      "manufacturer": "BAZA",
+      "name": "Cardamon",
+      "variant": "箱",
+      "grams": "250.0g",
+      "priceYen": 11000,
+      "country": "ﾛｼｱ"
+    },
+    {
+      "category": "パイプたばこ",
+      "manufacturer": "BAZA",
+      "name": "Pistachio",
+      "variant": "箱",
+      "grams": "250.0g",
+      "priceYen": 11000,
+      "country": "ﾛｼｱ"
+    },
+    {
+      "category": "パイプたばこ",
+      "manufacturer": "BAZA",
+      "name": "Peonies",
+      "variant": "箱",
+      "grams": "250.0g",
+      "priceYen": 11000,
+      "country": "ﾛｼｱ"
+    },
+    {
+      "category": "パイプたばこ",
+      "manufacturer": "BAZA",
+      "name": "Orange",
+      "variant": "箱",
+      "grams": "250.0g",
+      "priceYen": 11000,
+      "country": "ﾛｼｱ"
+    },
+    {
+      "category": "パイプたばこ",
+      "manufacturer": "BAZA",
+      "name": "Powder",
+      "variant": "箱",
+      "grams": "250.0g",
+      "priceYen": 11000,
+      "country": "ﾛｼｱ"
+    },
+    {
+      "category": "パイプたばこ",
+      "manufacturer": "BAZA",
+      "name": "Suede",
+      "variant": "箱",
+      "grams": "250.0g",
+      "priceYen": 11000,
+      "country": "ﾛｼｱ"
+    },
+    {
+      "category": "パイプたばこ",
+      "manufacturer": "BAZA",
+      "name": "Kashmir",
+      "variant": "箱",
+      "grams": "250.0g",
+      "priceYen": 11000,
+      "country": "ﾛｼｱ"
+    },
+    {
+      "category": "パイプたばこ",
+      "manufacturer": "BAZA",
+      "name": "Nuts",
+      "variant": "箱",
+      "grams": "250.0g",
+      "priceYen": 11000,
+      "country": "ﾛｼｱ"
+    },
+    {
+      "category": "パイプたばこ",
+      "manufacturer": "BAZA",
+      "name": "Fir",
+      "variant": "箱",
+      "grams": "250.0g",
+      "priceYen": 11000,
+      "country": "ﾛｼｱ"
+    },
+    {
+      "category": "パイプたばこ",
+      "manufacturer": "BAZA",
+      "name": "Mineral Water",
+      "variant": "箱",
+      "grams": "250.0g",
+      "priceYen": 11000,
+      "country": "ﾛｼｱ"
+    },
+    {
+      "category": "パイプたばこ",
+      "manufacturer": "BAZA",
+      "name": "Banana",
+      "variant": "箱",
+      "grams": "250.0g",
+      "priceYen": 11000,
+      "country": "ﾛｼｱ"
+    },
+    {
+      "category": "パイプたばこ",
+      "manufacturer": "BAZA",
+      "name": "Saffron",
+      "variant": "箱",
+      "grams": "250.0g",
+      "priceYen": 11000,
+      "country": "ﾛｼｱ"
+    },
+    {
+      "category": "パイプたばこ",
+      "manufacturer": "BAZA",
+      "name": "Rose",
+      "variant": "箱",
+      "grams": "250.0g",
+      "priceYen": 11000,
+      "country": "ﾛｼｱ"
+    },
+    {
+      "category": "パイプたばこ",
+      "manufacturer": "BAZA",
+      "name": "No Aroma 5",
+      "variant": "箱",
+      "grams": "250.0g",
+      "priceYen": 11000,
+      "country": "ﾛｼｱ"
+    },
+    {
+      "category": "パイプたばこ",
+      "manufacturer": "BAZA",
+      "name": "Fan",
+      "variant": "箱",
+      "grams": "250.0g",
+      "priceYen": 11000,
+      "country": "ﾛｼｱ"
+    },
+    {
+      "category": "パイプたばこ",
+      "manufacturer": "BAZA",
+      "name": "No Aroma 7",
+      "variant": "箱",
+      "grams": "250.0g",
+      "priceYen": 11000,
+      "country": "ﾛｼｱ"
+    },
+    {
+      "category": "パイプたばこ",
+      "manufacturer": "BAZA",
+      "name": "Blue Haskap",
+      "variant": "箱",
+      "grams": "250.0g",
+      "priceYen": 11000,
+      "country": "ﾛｼｱ"
+    }
+  ]
+}

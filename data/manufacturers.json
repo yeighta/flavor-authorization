@@ -244,6 +244,20 @@
         "https://shishadex.com/flavors/balli__bella-ciao/"
       ]
     },
+    "BAZA": {
+      "manufacturer": "BAZA",
+      "type": "shisha",
+      "confidence": "high",
+      "reason": "複数の検索結果で「Baza」がシーシャ（水タバコ）用のブランドであると明記されています。Hookah Battle の記事では「Hookah Battle legend」と紹介され、SmokeDex では「Baza Strong Tarragon Shisha」と製品名に「Shisha」が含まれ、KEMURI NOTE でも「シーシャフレーバー」と分類されています。また、wwhookah.com でもシーシャ用フレーバーとして販売されています。これらの記述から、BAZA ブランドの全製品はシーシャ用と判断できます。",
+      "brandFound": true,
+      "sources": [
+        "https://hub.hookahbattle.com/en/this-is-baza/",
+        "https://smokedex.info/en/p/3WxbX1HDJ9e/baza-tarragon-strong",
+        "https://kemurinote.com/flavor/33f3ca20-6b7e-49f3-ae3b-5a3ea96dd051",
+        "https://kemurinote.com/flavor/26675c2f-aaca-41e0-962a-2285245443b1",
+        "https://wwhookah.com/shop/flavours/base-lighter-mango-250g"
+      ]
+    },
     "BLACK BURN": {
       "manufacturer": "BLACK BURN",
       "type": "shisha",
